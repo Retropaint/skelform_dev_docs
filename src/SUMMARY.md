@@ -2,6 +2,7 @@
 
 - [Introduction](./introduction.md)
 - [Changelog](./changelog.md)
+- [References](./references.md)
 - [File Structure](./file-specs.md)
 - [Generic Runtimes](./generic-runtimes.md)
     - [`Animate()`](./generic/animate.md)
